@@ -1,0 +1,52 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+   font-family: "Poppins", sans-serif;
+}
+
+.faq_accoridian{
+  margin: 0 auto;
+  max-width: 800px;
+}
+
+.faq_accoridian h2{
+  margin-bottom: 20px;
+}
+
+.faq_item{
+  margin-bottom: 20px;
+  border: 1px solid #e0e0e0;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.faq_item_header{
+  background-color: #f7f7f7;
+  padding: 15px;
+  cursor: pointer;
+  font-size: 18px;
+  font-weight: 500;
+  color: #333;
+  transition: background-color 0.3s ease ;
+}
+
+.faq_item_header:hover{
+  background-color: #e0e0e0;
+}
+
+.faq_item_body{
+  background-color: #fff;
+  max-height: 0px;
+  overflow: hidden;
+  transition: max-height 0.5s ease;
+}
+
+.faq_item_body_content{
+  padding: 15px;
+  color: #555;
+}
+
+.faq_item.active .faq_item_body{
+  max-height: 300px;
+}
